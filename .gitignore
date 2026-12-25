@@ -9,3 +9,4 @@ data/faiss_index/
 *_backup.py
 .streamlit/
 *.txt.bak
+debug_output.txt
